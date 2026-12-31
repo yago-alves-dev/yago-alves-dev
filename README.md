@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá, eu sou o Yago Rafael Alves Amorim 👋
 
-<!--
-**yago-alves-dev/yago-alves-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação em Belo Horizonte, interessado em tecnologia, dados, inteligência artificial, atendimento ao cliente, vendas e suporte de TI.
 
-Here are some ideas to get you started:
+## O que estou aprendendo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- Java, HTML, CSS e JavaScript (conceitos)
+- Dados e inteligência artificial
+- Microsoft 365
+- CRM, vendas e atendimento ao cliente
+
+## Certificação
+
+- AI-900 — Fundação Bradesco
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/yago-rafael-alves-amorim/
+- E-mail: yagorafael065@gmail.com
+
+> Aprendendo todos os dias e construindo minha carreira em tecnologia.
